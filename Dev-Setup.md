@@ -1,6 +1,7 @@
 # Using the CSC servers
 
 `ssh <username>@hfcs.csclub.uwaterloo.ca`
+`ssh <username>@carbonated-water.csclub.uwaterloo.ca`
 
 # Building and Running the Rust Compiler
 
@@ -8,9 +9,37 @@
 
 Follow the instructions outlined in the [rustc-dev-guide](https://rustc-dev-guide.rust-lang.org/building/how-to-build-and-run.html)
 
-To run parallel processes: 
-`./x.py -j[#Number of parallel processes]`
+Before building, format your code to Rust Community Standards:
+`./x.py fmt`
+
+To build using parallel processes: 
+`./x.py build -j[#Number of parallel processes]`
+
+To do incremental builds: (This might require more storage space):
+`./x.py build -i`
+
+Run the test suite
+`./x.py test`
 
 # Keeping the connection alive
 
-If you are intending to ssh into a remote computer, you will likely face the problem of being disconnected. You can prevent this from happening by using tools such a [tmux](https://github.com/tmux/tmux/wiki)
+If you are intending to ssh into a remote computer, you will likely face the problem of being disconnected. You can prevent this from happening by using tools such a [tmux](https://github.com/tmux/tmux/wiki) or [screen](https://www.gnu.org/software/screen/manual/screen.html).
+
+To use `screen`
+
+```sh
+# Create a named screen session
+screen -S <name of the session>
+
+# Do your work
+# More work
+
+# Oops connection disconnected!
+# ssh again to the server
+
+# List all active screen sessions
+screen -ls
+
+# Reattach to a screen session
+screen -r <session name>
+```
