@@ -1,6 +1,7 @@
 # Using the CSC servers
 
 `ssh <username>@hfcs.csclub.uwaterloo.ca`
+
 `ssh <username>@carbonated-water.csclub.uwaterloo.ca`
 
 # Building and Running the Rust Compiler
