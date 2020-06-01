@@ -15,7 +15,7 @@ Before building, format your code to Rust Community Standards:
 To build using parallel processes: 
 `./x.py build -j[#Number of parallel processes]`
 
-To do incremental builds: (This might require more storage space):
+To do incremental builds (this might require more storage space):
 `./x.py build -i`
 
 Run the test suite
