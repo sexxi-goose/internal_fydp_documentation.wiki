@@ -64,3 +64,15 @@ screen -ls
 # Reattach to a screen session
 screen -r <session name>
 ```
+
+# Searching the codebase
+
+`ripgrep` is great. You can install on mac using `brew install ripgrep`, it is also already installed on `hfcs`.
+
+You can use it the following ways:
+
+```sh
+rg -A5 <regex> # prints 5 lines after your search result along with the matching line
+rg -B5 <regex> # prints 5 lines before your search result along with the matching line
+rg -C5 <regex> # prints 5 lines before and 5 line after your search result along with the matching line
+```
