@@ -26,6 +26,26 @@ Run the test suite
 
 If you are intending to ssh into a remote computer, you will likely face the problem of being disconnected. You can prevent this from happening by using tools such a [tmux](https://github.com/tmux/tmux/wiki) or [screen](https://www.gnu.org/software/screen/manual/screen.html). This means ssh then use the tool not the opposite.
 
+To use `tmux`
+
+```sh
+# Create a named screen session
+tmux new -s<name of the session>
+
+# Do your work
+# More work
+
+# Oops connection disconnected!
+# ssh again to the server
+
+# List all active screen sessions
+tmux ls
+
+# Reattach to a screen session
+tmux attach -t<session name>
+```
+
+
 To use `screen`
 
 ```sh
