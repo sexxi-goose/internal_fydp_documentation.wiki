@@ -67,12 +67,30 @@ screen -r <session name>
 
 # Searching the codebase
 
-`ripgrep` is great. You can install on mac using `brew install ripgrep`, it is also already installed on `hfcs`.
+`ripgrep` is great. 
 
-You can use it the following ways:
+## Install 
+Mac: `brew install ripgrep`.
 
+Ubuntu: `sudo snap install ripgrep --classic`.
+
+It is available on `hfcs`.
+
+## Use
+`rg <search string>`
+
+If the search string is regex or contains space, make sure to put them in double quotes. 
+
+By default ripgrep recursively searches all folders, but you can provide file pattern for current directory.
+
+Eg: 
+`rg <search string> *.txt`: to search txt files.
+
+### Getting more context from search results
 ```sh
-rg -A5 <regex> # prints 5 lines after your search result along with the matching line
-rg -B5 <regex> # prints 5 lines before your search result along with the matching line
-rg -C5 <regex> # prints 5 lines before and 5 line after your search result along with the matching line
+rg -A5 "<regex>" # prints 5 lines after your search result along with the matching line
+rg -B5 "<regex>" # prints 5 lines before your search result along with the matching line
+rg -C5 "<regex>" # prints 5 lines before and 5 line after your search result along with the matching line
 ```
+
+Fun fact: `rg` uses Rust's regex crate. 
