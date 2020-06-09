@@ -6,10 +6,14 @@ To simplify day to day task, we have built some automated tools to simplify our 
 
 # Sexxi-Webhook
 
-It is suppose to be run on caffeine. It receives the request for job on caffeine and complete the job on another machine. It is a shared machine so we can't do whatever we want. Caffeine is the only machine that can be accessed outside.
+A CI job server built using Rust that runs rust-lang test suite using CSC machines. It runs on the caffeine node since it is the only CSC machines exposed to the network. It then use other CSC machines to run build/test jobs.
 
-The project is making some assumptions.
-We are using scratch file system because we have a limit of 4GB per user.
+The job server caches build log file in a public static file server and the job queue information can be accessed through /jobs endpoint.
+
+Caffeine is a shared machine so we can't do whatever we want, this is why build/test jobs are being run on another machine.
+
+The project is making some assumptions:
+* We are using scratch file system because we have a limit of 4GB per user.
 
 ## Workflow:
 
@@ -23,6 +27,10 @@ We are using scratch file system because we have a limit of 4GB per user.
 8. else it just post a failed comment
 
 Two big components: **server** and **job_runner**.
+
+## Setup
+
+https://github.com/sexxi-goose/sexxi-webhook/blob/master/README.md
 
 
 
