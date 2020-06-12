@@ -52,9 +52,10 @@ Run `git remote add upstream git@github.com:rust-lang/rust.git`
 
 You will also need to add your ssh key to the ssh-agent:
 
-`eval $(ssh-agent -s)`
-
-`ssh-add -k ~/.ssh/id_rsa`
+```sh
+$ eval $(ssh-agent -s)
+$ ssh-add -k ~/.ssh/id_rsa
+```
 
 You can now confirm everything works by running `ssh git@github.com`. If there are no error messages, you are all good!
 
