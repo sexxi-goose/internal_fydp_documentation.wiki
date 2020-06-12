@@ -67,7 +67,13 @@ Add the following to your `~/.bashrc`: `curl -u sexxi-bot:[token] https://api.gi
 
 Clone the `sexxi-goose/rust` repo using HTTPS
 
-Run `git remote add upstream https://github.com/rust-lang/rust.git`
+Run:
+```
+git remote add upstream https://github.com/rust-lang/rust.git
+git remote remove origin
+git remote add origin https://sexxi-bot:[token]@github.com/sexxi-goose/rust.git
+```
+
 
 
 
