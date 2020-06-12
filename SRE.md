@@ -63,6 +63,8 @@ You can now confirm everything works by running `ssh git@github.com`. If there a
 
 #### Option 2: HTTPS
 
+**THIS IS BAD!!!! DON'T DO THIS UNLESS YOU HAVE TO. KILL YOUR TOKEN WHEN DONE!!!**
+
 Add the following to your `~/.bashrc`: `curl -u sexxi-bot:[token] https://api.github.com/user`
 
 Clone the `sexxi-goose/rust` repo using HTTPS
