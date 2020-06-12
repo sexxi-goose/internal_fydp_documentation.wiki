@@ -46,6 +46,8 @@ If you don't have a scratch folder yet, make one `mkdir /scratch/[userid]`
 
 Add a symbolic link to your directory `ln -s /scratch/[userid] $HOME/scratch`
 
+#### Option 1: SSH
+
 Clone the `sexxi-goose/rust` repo using SSH
 
 Run `git remote add upstream git@github.com:rust-lang/rust.git`
@@ -59,6 +61,13 @@ $ ssh-add -k ~/.ssh/id_rsa
 
 You can now confirm everything works by running `ssh git@github.com`. If there are no error messages, you are all good!
 
+#### Option 2: HTTPS
+
+Add the following to your `~/.bashrc`: `curl -u sexxi-bot:[token] https://api.github.com/user`
+
+Clone the `sexxi-goose/rust` repo using HTTPS
+
+Run `git remote add upstream https://github.com/rust-lang/rust.git`
 
 
 
