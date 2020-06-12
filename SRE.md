@@ -36,6 +36,20 @@ If `cargo build` does not work, this means you need to install rust and cargo. Y
 
 https://github.com/sexxi-goose/sexxi-webhook/blob/master/README.md
 
+### Log files
+
+If you don't have one yet, add a `build-logs` directory under your `www` directory
+
+### Scratch
+
+If you don't have a scratch folder yet, make one `mkdir /scratch/[userid]`
+
+Add a symbolic link to your directory `ln -s /scratch/[userid] $HOME/scratch`
+
+Clone the `sexxi-goose/rust` repo using SSH
+
+Run `git remote add upstream git@github.com:rust-lang/rust.git`
+
 
 
 
