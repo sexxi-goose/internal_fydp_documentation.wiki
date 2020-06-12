@@ -30,6 +30,10 @@ Two big components: **server** and **job_runner**.
 
 ## Setup
 
+You should ssh on caffeine `ssh [userid]@caffeine.csclub.uwaterloo.ca`
+
+If `cargo build` does not work, this means you need to install rust and cargo. You can do so using `curl https://sh.rustup.rs -sSf | sh`
+
 https://github.com/sexxi-goose/sexxi-webhook/blob/master/README.md
 
 
