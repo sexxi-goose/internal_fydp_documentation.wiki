@@ -22,6 +22,17 @@ To do incremental builds (this might require more storage space):
 Run the test suite
 `./x.py test`
 
+# Testing & Debugging
+
+Suggestions for testing and debugging.
+* Checkout master branch and pull latest changes
+* Compile source code using `./x.py build -i -j32`
+* Create a new branch that includes your new changes
+* Compile and test using `./x.py test -i -j32 --keep-stage 1`**
+* If needed, get backtrace using `RUST_BACKTRACE=1 ./x.py test -i -j32 --keep-stage 1`**
+
+** `--keep-stage 1` will keep the initial compiler and use that compiler to compile your changes and perform testing. This is better for several reasons. In addition to being way faster to compile, the new compiler can fail compiling the new compiler as a result of behavioral changes but without providing useful insight. If you use the old compiler to compile the new compiler, the compilation will succeed and tests may fail, providing more useful insight!
+
 # Keeping the connection alive
 
 If you are intending to ssh into a remote computer, you will likely face the problem of being disconnected. You can prevent this from happening by using tools such a [tmux](https://github.com/tmux/tmux/wiki) or [screen](https://www.gnu.org/software/screen/manual/screen.html). This means ssh then use the tool not the opposite.
