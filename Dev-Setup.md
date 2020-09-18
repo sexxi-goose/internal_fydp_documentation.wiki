@@ -30,6 +30,7 @@ Suggestions for testing and debugging.
 * Create a new branch that includes your new changes
 * Compile and test using `./x.py test -i -j32 --keep-stage 1`**
 * If needed, get backtrace using `RUST_BACKTRACE=1 ./x.py test -i -j32 --keep-stage 1`**
+* Instead of running all the tests, it might be easier to run certain tests or own tests, to do so look at [using dev builds](https://github.com/sexxi-goose/internal_fydp_documentation/wiki/Using-dev-builds)
 
 ** `--keep-stage 1` will keep the initial compiler and use that compiler to compile your changes and perform testing. This is better for several reasons. In addition to being way faster to compile, the new compiler can fail compiling the new compiler as a result of behavioral changes but without providing useful insight. If you use the old compiler to compile the new compiler, the compilation will succeed and tests may fail, providing more useful insight!
 
